@@ -1,1 +1,0 @@
-Ariya Boonchoo
